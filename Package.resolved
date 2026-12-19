@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/easybar-app/easybar-kit",
       "state" : {
-        "revision" : "7bc187a444600673da4f12bca4ee276b4674d4e6",
-        "version" : "0.7.8"
+        "revision" : "113f46f35af412036120e065c785a478e047d4bc",
+        "version" : "0.8.0"
       }
     },
     {
